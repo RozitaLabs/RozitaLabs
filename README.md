@@ -14,7 +14,7 @@ My background in graphic design shapes how I approach analysis. Before choosing 
 | [Demand Backtest](https://github.com/RozitaLabs/demand-backtest) | Does a promotion-aware forecast beat last week's sales over 40 weeks? | Python, regression |
 | [Retail Margin Lab](https://github.com/RozitaLabs/retail-margin-lab) | Why did gross profit fall while sales grew? | SQLite, Python |
 
-These AI-assisted demos use synthetic data. Each includes runnable code, tests, and a chart of the results.
+These demos use synthetic data. Each includes runnable code, tests, and a chart of the results.
 
 ## What I work on
 
