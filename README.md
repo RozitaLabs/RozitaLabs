@@ -6,6 +6,16 @@ I’ve worked as a freelance data scientist and Python developer since 2021. I w
 
 My background in graphic design shapes how I approach analysis. Before choosing a chart, I ask what the reader needs to compare and which details could change their interpretation.
 
+## Selected projects
+
+| Project | Question | Tools |
+| --- | --- | --- |
+| [Vibration Watch](https://github.com/RozitaLabs/vibration-watch) | Which sensor readings suggest a sustained change or repeated impacts? | C++17, Python, NumPy |
+| [Demand Backtest](https://github.com/RozitaLabs/demand-backtest) | Does a promotion-aware forecast beat last week's sales over 40 weeks? | Python, regression |
+| [Retail Margin Lab](https://github.com/RozitaLabs/retail-margin-lab) | Why did gross profit fall while sales grew? | SQLite, Python |
+
+These AI-assisted demos use synthetic data. Each includes runnable code, tests, and a chart of the results.
+
 ## What I work on
 
 | Area | Work |
